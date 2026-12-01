@@ -6,13 +6,42 @@ Projects built on the You.com platform at hackathons, with winners called out fo
 
 ## Contents
 
+- [Creator Economy Hack](#creator-economy-hack) — November 2026
 - [BEYOND 9TO5 Buildathon](#beyond-9to5-buildathon) — November 2026
 - [Speech to Ship Hackathon](#speech-to-ship-hackathon) — November 2026
+- [Ground Truth: The Live Agents Hackathon](#ground-truth-the-live-agents-hackathon) — November 2026
 - [Hack with YOU: Halloween Edition](#hack-with-you-halloween-edition) — October 2026
 - [The Recursive Agents Hackathon](#the-recursive-agents-hackathon) — October 2026
 - [Build with YOU Hackathon NYC](#build-with-you-hackathon-nyc) — September 2026
 - [2026 Bay Area Edition](#2026-bay-area-edition) — July 2026
 - [2025 Agentic Hackathon](#2025-agentic-hackathon) — October 2025
+
+## Creator Economy Hack
+
+Hosted by localhost:nyc and GenZtea with You.com on November 22, 2026 in New York City. At the [Creator Economy Hack](https://creator-economy-you-hack.devpost.com/), creators and engineers spent one day building AI tools for creators on the You.com API. Eighteen projects were submitted to its [gallery](https://creator-economy-you-hack.devpost.com/project-gallery). Every project that used a You.com API is listed alphabetically except for the winner. Entries link a public repository where there is one, otherwise a demo.
+
+### Winners
+
+- 🥇 [FootNote AI](https://youtu.be/GHHKSAKXnKU) - AI video producer that finds a sourced story, records one take, and returns a captioned video with the sources attached, so creators can inspect the passage behind each claim. *Search*
+
+### All Submissions
+
+- [BonAppTea](https://github.com/AaronUppal-AI/BonAppTea) - Marketing co-pilot for independent restaurants that spots food trends before they peak, tells the chef what to film, and vets local creators, with web proof from You.com for every trend. By [@AaronUppal-AI](https://github.com/AaronUppal-AI). [Demo](https://vimeo.com/1249160268) [Live](https://bonapptea.vercel.app) *Search*
+- [DealCheck](https://github.com/7dracoder/DealCheck) - Live, cited second opinion on a creator's brand deal that checks whether the brand is real, what the scams look like, which terms to fix, and what the deal is worth. By [@7dracoder](https://github.com/7dracoder). [Demo](https://youtu.be/2p_EqjoSyHY) *Search · Extract · Research*
+- [Lens](https://github.com/heyitsrhoda/Lens) - Founder studio for LinkedIn that reads a company's site, listens to public conversations about its product and competitors, and drafts posts, replies, and DMs for approval. By [@heyitsrhoda](https://github.com/heyitsrhoda). [Live](https://lens-git-main-rhoda-robys-projects.vercel.app) *Search · Extract*
+- [Offer Check](https://github.com/patricktgolden-prog/offer-check) - Reads a brand-deal email or DM, verifies the sender against the brand's real domain, opens its links safely, and checks scam reports and this month's news. By [@patricktgolden-prog](https://github.com/patricktgolden-prog). [Demo](https://youtu.be/sf3M7oRXslM) *Search · Extract · Research*
+- [OpenRoad](https://github.com/Stephen2077/vin-report-ai) - Turns a VIN into a free bilingual car report, pairing NHTSA safety data with a live market price range and a cited buyer briefing from You.com. By [@Stephen2077](https://github.com/Stephen2077). *Search · Research*
+- [Recall Watch](https://github.com/AlexandraCodes/total-recall) - Checks baby gear for recalls and safety warnings before a parenting creator links it, then keeps watching every linked product and drafts the follow-up post. By [@AlexandraCodes](https://github.com/AlexandraCodes) and [@A-Mozeak](https://github.com/A-Mozeak). [Demo](https://www.loom.com/share/05383a94edd34999a07db4c3e02dd27c) *Search · Extract · Research*
+- [Resonate](https://github.com/Asyboi/Resonate) - Turns a personal note or one-line idea into a post for people facing the same struggle this week, mapping what the niche is saying through You.com. By [@Asyboi](https://github.com/Asyboi). [Demo](https://youtu.be/pBrFPSY20GI) [Live](https://resonate-ten-pi.vercel.app) *Search · Contents · Answer · Research*
+- [Resurface](https://github.com/saikrishnabolla/resurface) - Matches a creator's back catalog to the news and trends You.com finds each day, suggesting old clips worth reposting today. By [@saikrishnabolla](https://github.com/saikrishnabolla), [@ZacO-27](https://github.com/ZacO-27), and [@wellessharp11-beep](https://github.com/wellessharp11-beep). [Live](https://resurface-nyc.vercel.app) *Search*
+- [Safka](https://github.com/Jassem-Toumi/safka) - Sponsorship marketplace prototype where brands build campaigns, find YouTube creators through evidence sourced with You.com, and run sponsorships with simulated payment. By [@Jassem-Toumi](https://github.com/Jassem-Toumi) and [@cszach](https://github.com/cszach). *Search · MCP*
+- [Ultraviolet](https://github.com/Alex130803/Hackton-YOU) - Finds brands that are paying creators this week and drafts a cited pitch the creator approves, and checks whether an incoming brand deal is real and what to do next. By [@Alex130803](https://github.com/Alex130803) and [@drxyu](https://github.com/drxyu). *Search · Extract · Research*
+- [Unboxed](https://github.com/yh5050/Product-Finder) - Marketplace demo where brands post a product, You.com research decides what to screen creators for, and brand and creator agents negotiate a term sheet both sides approve. By [@yh5050](https://github.com/yh5050). [Demo](https://youtu.be/RUkV38dFq38) [Live](https://yh5050.github.io/Product-Finder/) *Search · Research*
+- [Vetted App](https://github.com/rtralrayhan/vettedapp) - Finds brands that fit a creator's content and are paying now, and scores a brand, manager, or promo email for scam risk, with sources for every check. By [@rtralrayhan](https://github.com/rtralrayhan), [@krizhan](https://github.com/krizhan), and [@Junayed-here](https://github.com/Junayed-here). [Demo](https://youtube.com/shorts/pTrZdiX_B_g) [Live](https://www.vettedapp.nyc) *Search · Answer · Extract · Research*
+- [Vetted: A Trend Evidence Radar](https://youtu.be/fH6Kvvnie0Q) - Finds emerging trends in a creator's field on the live web and grades the evidence behind each one, warning when a trend rests on a single or sponsored source. *Search · Contents*
+- [Vindi](https://github.com/justthea/vindi) - Scans the live web for stores selling with a creator's name, shows the evidence, and drafts a licensing offer or removal request for the creator to send. By [@justthea](https://github.com/justthea). [Demo](https://youtu.be/PqS3lTDZiAE) *Search · Contents · Research*
+- [Wave](https://github.com/ssachis/the-algorithm) - Takes a YouTube Short, finds others on the same idea, shows which beat their creator's usual reach, and explains with sources why the idea is moving now. By [@ssachis](https://github.com/ssachis), [@MelodyZhang211](https://github.com/MelodyZhang211), and [@khyatithapliyal](https://github.com/khyatithapliyal). *Search · Research*
+- [youTrends](https://github.com/Mkultra00/signalfire) - Takes a creator's niche and returns the three freshest trends and memes on the live web with sources, what to make first, and a brief that refuses to write itself without citations. By [@Mkultra00](https://github.com/Mkultra00) and [@panforrest](https://github.com/panforrest). [Demo](https://youtu.be/UmPTOiGJ8IU) *Search · Contents*
 
 ## BEYOND 9TO5 Buildathon
 
@@ -54,6 +83,37 @@ Hosted by Willow, Emergent, and You.com on November 20, 2026 at Emergent HQ in S
 - [Sketch & Sword](https://parchment-booth.emergent.host) - Booking platform for caricature artists at Paris medieval fairs, with an event radar that finds upcoming festivals, dates, and vendor deadlines through You.com search. *Search*
 - [Verdict](https://voice-diligence.emergent.host) - Voice-first diligence assistant for a vegan vinyl shop in Madeira that researches any record with You.com and rules BUY, NO BUY, or NEED MORE RESEARCH against clear vegan rules. *Search*
 - [Writer's Block Night](https://pitch-night-lima.emergent.host) - Writers' room for stuck novelists at a Lima comedy club, where four local characters pitch what happens next, each built on a real place found live with You.com. *Search*
+
+## Ground Truth: The Live Agents Hackathon
+
+Hosted by The Builder Series, You.com, and localhost:nyc on November 14, 2026 at XDC Tech in New York City. [Ground Truth](https://ground-truth-you-hack.devpost.com/) was a one-day sprint to build agents that don't guess, using the You.com API for live, cited access to the web. Twenty-one projects were submitted to its [gallery](https://ground-truth-you-hack.devpost.com/project-gallery). Every project that used a You.com API is listed alphabetically except for the winner. Entries link a public repository where there is one, otherwise a live app, a demo, or the project's Devpost page.
+
+### Winners
+
+- 🥇 [ElseWhere](https://github.com/arnabd1999/Hackathon-elsewhere) - Takes a startup idea and finds the real companies that already tried a version of it, in its own industry and others, checking whether each is alive today with a receipt for every claim. By [@arnabdas1999](https://github.com/arnabdas1999), [@ssachis](https://github.com/ssachis), [@khyatithapliyal](https://github.com/khyatithapliyal), and [@Namantyagi2727](https://github.com/Namantyagi2727). [Demo](https://youtu.be/t6nW4qDTuVg) *Search · Contents · Research*
+
+### All Submissions
+
+- [Alphastock](https://github.com/guangl2011/AlphaStock) - Bilingual English and Chinese signal research on U.S.-listed AI-energy and Physical-AI equities, with three equal-weight indices and You.com searches for corporate events. By [@guangl2011](https://github.com/guangl2011). [Live](https://1jsghfbtjy-3000.hosted.obvious.ai) *Search*
+- [Chainwise](https://github.com/lvhack7/chainwise) - Crypto copilot that turns portfolio data, market news from You.com, and live swap quotes into decisions you review and approve. By [@lvhack7](https://github.com/lvhack7). [Demo](https://youtu.be/220IXVQKu8w) *Search*
+- [Competitor Watch](https://github.com/zanzanYL/youcom-monitor) - Tracks fresh coverage of the companies you follow, detects what changed since the last snapshot, and writes cited briefs that flag when sources disagree. By [@zanzanYL](https://github.com/zanzanYL). [Demo](https://youtu.be/vxji0yfs6Mw) *Search · Contents · Research*
+- [Constellation](https://devpost.com/software/constellation-cyonz4) - Builds a sourced knowledge graph of a company from its URL, with You.com searches finding competitors and regulations, then tells each team what changed and what to do. *Search · Contents*
+- [El Jerimo](https://devpost.com/software/el-jerimo) - Watches market news, filings, and policy updates for a watchlist, then logs a cited verdict and an alert or simulated paper trade for each relevant change. *Search · Answer · Research · Finance Research*
+- [FireBreak](https://github.com/buddhsen-tripathi/ground-truth-hack) - Watches repository lockfiles for vulnerable dependencies, pulls early warnings from security news through You.com, and tests each fix in a sandbox before a pull request is opened. By [@buddhsen-tripathi](https://github.com/buddhsen-tripathi). [Demo](https://youtu.be/6i55EUFMQeE) *Search*
+- [First Strike](https://github.com/zglyn/ground-truth) - Agent swarm that groups breaking news into events, traces their impact on your holdings, and writes a thesis where every quote is checked against its source. By [@zglyn](https://github.com/zglyn). [Demo](https://youtu.be/eABffsrOw4E) *Search · Research*
+- [Foreshock](https://foreshock.lovable.app) - Traces a business rumor to its earliest report, separates original reporting from echoes, and assigns a status with the evidence that would confirm or kill it. *Search · Contents · Research*
+- [Ghost CLI](https://youtu.be/69oPGXDG0AA) - Terminal research agent for VCs that sends parallel scouts across the live web through You.com Search, briefs you on what's moving, and keeps a company watchlist. *Search*
+- [Load Bearing](https://github.com/shlyakh/load-bearing) - Finds newly published forecasting methods, judges whether they fit a power-grid load problem with every claim cited, and runs the runnable ones on a frozen benchmark. By [@shlyakh](https://github.com/shlyakh). [Demo](https://youtu.be/BPriVxxAkko) [Live](https://shlyakh.github.io/load-bearing/) *Search · Contents · Research · MCP*
+- [Luma Lead](https://devpost.com/software/luma-lead) - Parses Luma event links and recommends attendees to meet or follow up with, based on shared interests.
+- [Overlap](https://youtu.be/7_xe-upxcMo) - Researches the people at an event with You.com and suggests who should meet, helping organizers make introductions.
+- [PivotWire](https://devpost.com/software/pivotwire) - Detects pricing-page changes, verifies every quoted value against source snapshots, and sends evidence-backed alerts. *Search · Contents · Research*
+- [Provenance](https://github.com/michaelnjoku347/Provenance) - Checks the claim behind an image, post, or article link and returns one verdict with its sources, answering Unverified instead of guessing when evidence is thin. By [@michaelnjoku347](https://github.com/michaelnjoku347). [Demo](https://youtu.be/nM6-IBCV4cg) *Search · Contents · Answer · Research*
+- [Pulmonary Embolism 3D Disease Intelligence](https://github.com/blckassembly/Pulmonary-Embolism) - 3D digital twin of a pulmonary embolism with a drug search that checks generic drugs against live web evidence through You.com. By [@blckassembly](https://github.com/blckassembly). [Demo](https://youtu.be/cyQPcPFGu-w) [Live](https://pulmonary-embolism.vercel.app) *Search · MCP*
+- [Sherlock Capital](https://github.com/bondanherumurti-transfez/matcha) - Checks every claim in a startup's pitch deck with a team of research agents that search the web through the You.com MCP server. By [@castroaillc](https://github.com/castroaillc), [@ysongh](https://github.com/ysongh), and [@bondanherumurti-transfez](https://github.com/bondanherumurti-transfez). [Demo](https://youtu.be/sLvUYqUUQgc) *Search · MCP*
+- [Studyhall](https://github.com/Darrenk328/studyhall---hackathon) - Answers questions from the live web, checks every claim against its source, and can fact-check another AI's answer. By [@Darrenk328](https://github.com/Darrenk328) and [@Rayan-Python](https://github.com/Rayan-Python). [Demo](https://youtu.be/2dcSTCrB5Ks) *Search · Contents*
+- [TripWire](https://github.com/RushiPardeshi/ground-truth-hackathon) - Tells a seller which tools a target company runs, which teams use them, and why now, with every claim quoted from a dated source. By [@seangani](https://github.com/seangani) and [@RushiPardeshi](https://github.com/RushiPardeshi). [Demo](https://youtu.be/fQ6oQu15Hlo) *Search · Contents · Answer · Research*
+- [verify.ai](https://devpost.com/software/verify-ai-r259bs) - Verifies refunds made by AI support agents against the bank's authorization, the payment provider's records, and merchant policy researched through You.com. *Search · Contents*
+- [youFuhnance](https://devpost.com/software/youfuhnance) - Agent team that watches the live web for news on a private-credit fund's borrowers, alerts only on corroborated claims with quoted receipts, and turns each alert into an action plan. *Search · Contents · MCP*
 
 ## Hack with YOU: Halloween Edition
 
