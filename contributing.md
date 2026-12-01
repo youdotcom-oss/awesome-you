@@ -49,11 +49,12 @@ expected to keep them alive forever.
 
    Rules:
 
-   - Name the project the way its own README names it. Submission forms and event
-     spreadsheets carry typos, descriptions in place of names, and company prefixes,
-     so the README wins. Two exceptions: ignore repository or venue suffixes that
-     aren't part of the product name, and fall back to the submitted name when the
-     README is unmodified scaffolding that never names the project.
+   - Name the project the way the team submitted it, keeping its spelling and
+     capitalization. Use the README's name instead when the submitted name is a
+     placeholder, a track label, a description, or a typo, or when the README shows
+     the project was renamed. A README heading that describes the project rather
+     than naming it never replaces the submitted name. Ignore repository or venue
+     suffixes that aren't part of the product name.
    - Description starts with an uppercase letter and ends with a period.
    - Description does not repeat the project name.
    - Credit the builder by GitHub handle, not by full name. Handles are already
